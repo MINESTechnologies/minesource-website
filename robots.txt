@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minestechnologies.github.io/minesource-website/sitemap.xml
